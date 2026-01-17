@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "ZhangCang": {
+      "commandName": "Project",
+      "commandLineArgs": "test.zhang",
+      "workingDirectory": "E:\\ZhangCang\\tests"
+    }
+  }
+}
